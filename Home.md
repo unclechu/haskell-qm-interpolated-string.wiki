@@ -1,1 +1,1 @@
-Welcome to the haskell-qm-interpolated-string wiki!
+* [Info for developers](https://github.com/unclechu/haskell-qm-interpolated-string/wiki/Info-for-developers)
