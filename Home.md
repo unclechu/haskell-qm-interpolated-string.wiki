@@ -1,1 +1,1 @@
-* [Instructions for releasing new version to the Hackage](https://github.com/unclechu/haskell-qm-interpolated-string/wiki/How-to-release-new-version)
+---
